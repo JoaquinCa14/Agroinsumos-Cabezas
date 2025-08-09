@@ -1,0 +1,98 @@
+.navbar-header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.navbar {
+  background-color: #222;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.navbar-expand-lg {}
+
+.navbar-dark {}
+
+.custom-navbar {}
+
+.container {}
+
+.navbar-brand {
+  display: flex;
+  align-items: center;
+  color: #fff;
+  font-weight: bold;
+  text-decoration: none;
+  font-size: 1.2rem;
+}
+
+.d-flex {
+  display: flex;
+}
+
+.align-items-center {
+  align-items: center;
+}
+
+.me-2 {
+  margin-right: 0.5rem;
+}
+
+.navbar-logo {
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+}
+
+.navbar-toggler {
+  background: none;
+  border: none;
+  color: #fff;
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+
+.navbar-toggler-icon {}
+
+.collapse {}
+
+.navbar-collapse {}
+
+.navbar-collapse.show {
+  display: block;
+}
+
+#navbarNav {}
+
+.navbar-nav {
+  list-style: none;
+  display: flex;
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+}
+
+.me-auto {
+  margin-right: auto;
+}
+
+.mb-2 {
+  margin-bottom: 0.5rem;
+}
+
+.mb-lg-0 {}
+
+.nav-item {}
+
+.nav-link {
+  color: #fff;
+  text-decoration: none;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  transition: background 0.2s;
+}
+
+.nav-link.active,
+.nav-link:hover {
+  background: #444;
+} 
